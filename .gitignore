@@ -1,0 +1,26 @@
+# Python / virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Secrets - never commit these
+.env
+
+# Training artifacts
+lora_adapters/
+lora_adapters_final/
+outputs/
+data/
+results/
+
+# Testing / tooling caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
